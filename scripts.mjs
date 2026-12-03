@@ -1,4 +1,4 @@
-import 'dotenv/config'
+import 'dotenv/config';
 import fs from 'fs';
 import path from 'path';
 import { Octokit } from 'octokit';
@@ -45,10 +45,10 @@ function getProjectLineString(item) {
     item.homepage ? `[\`#homepage\`](${item.homepage})` : '-',
     item.github && item.stars !== false 
       ? `[![GitHub stars](https://img.shields.io/github/stars/${item.github}?style=flat&label=)](https://github.com/${item.github}/stargazers)` 
-      : '  ',
+      : '-',
     item.npm && item.lastCommit !== false
       ? `[![NPM Downloads](https://img.shields.io/npm/dm/${item.npm}.svg?label=&logo=npm&style=flat&labelColor=ffacab&color=dd4e4c)](https://www.npmjs.com/package/${item.npm})`
-      : '  '
+      : '-'
   ];
   
   return cells.join(' | ');
@@ -58,8 +58,18 @@ function getProjectLineString(item) {
  * Initialize Octokit client
  */
 function createOctokitClient() {
+  const auth = process.env.GITHUB_TOKEN?.trim()
+    || process.env.GH_TOKEN?.trim()
+    || process.env.AUTH?.trim();
+
+  if (!auth) {
+    throw new Error(
+      'GitHub authentication token is missing. Set GITHUB_TOKEN in .env or your shell environment.'
+    );
+  }
+
   return new Octokit({
-    auth: process.env.AUTH || '',
+    auth,
     throttle: {
       onRateLimit(retryAfter, options, octokit) {
         octokit.log.warn(

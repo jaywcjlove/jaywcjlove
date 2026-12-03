@@ -723,5 +723,21 @@
   "jaywcjlove/SVGSymbolKit": {
     "version": true,
     "category": "swift"
-  }
+  },
+  "jaywcjlove/awesome-rust-apps": {
+    "version": true,
+    "category": "handbook"
+  },
+  "jaywcjlove/awesome-web-app": {
+    "version": true,
+    "category": "handbook"
+  },
+  "jaywcjlove/dock-lift": {
+    "category": "macos"
+  },
+  "jaywcjlove/insta360-mic-wallpapers": {},
+  "jaywcjlove/jumpro": {
+    "category": "macos"
+  },
+  "jaywcjlove/myapps": {}
 }
