@@ -16,7 +16,7 @@
   Hi, I'm Kenny, Fullstack developer from Suzhou, China.
   <p>
     <a href="http://weibo.com/pc175">Weibo</a> • 
-    <a href="https://twitter.com/jaywcjlove">Twitter</a> • 
+    <a href="https://twitter.com/jaywcjlove">Twitter(𝕏)</a> • 
     <a href="mailto:kennyiseeyou@gmail.com">E-Mail</a> • 
     <a href="https://jaywcjlove.github.io/#/sponsor">Sponsor</a> • 
     <a href="https://wangchujiang.com/quick-rss/feeds/">Feeds</a> • 
