@@ -73,6 +73,9 @@
   
   <br>
   <p>
+    <a href="https://amical.ai/?utm_source=awesome-mac">
+      <img alt="Amical" height="86" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
+    </a>
     <a href="https://enconvo.com">
       <img alt="Enconvo" height="86" src="https://jaywcjlove.github.io/sponsor/enconvo.com.png">
     </a>
