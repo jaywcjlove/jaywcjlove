@@ -73,38 +73,41 @@
   
   <br>
   <p>
-    <a href="https://amical.ai/?utm_source=awesome-mac">
+    <a target="_blank" href="https://amical.ai/?utm_source=awesome-mac">
       <img alt="Amical" height="86" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
     </a>
-    <a href="https://enconvo.com">
+    <a target="_blank" href="https://enconvo.com">
       <img alt="Enconvo" height="86" src="https://jaywcjlove.github.io/sponsor/enconvo.com.png">
     </a>
-    <a href="https://getapps.cafe/">
+    <a target="_blank" href="https://getapps.cafe/">
       <img alt="getapps.cafe" height="86" src="https://jaywcjlove.github.io/sponsor/getapps.cafe.png">
     </a>
-    <a href="https://apps.apple.com/app/apple-store/id6757860829?pt=80185800&ct=jay&mt=8">
+    <a target="_blank" href="https://apps.apple.com/app/apple-store/id6757860829?pt=80185800&ct=jay&mt=8">
       <img alt="SubList" height="86" src="https://jaywcjlove.github.io/sponsor/SubList.jpg">
     </a>
-    <a href="https://doloffer.com">
+    <a target="_blank" href="https://doloffer.com">
       <img alt="HiPixel" height="86" src="https://jaywcjlove.github.io/sponsor/doloffer.jpg">
     </a>
-    <a href="https://hipixel.5km.tech/">
+    <a target="_blank" href="https://hipixel.5km.tech/">
       <img alt="HiPixel" height="86" src="https://jaywcjlove.github.io/sponsor/HiPixel.jpeg">
     </a>
-    <a href="https://screensage.pro/">
+    <a target="_blank" href="https://screensage.pro/">
       <img alt="ScreenSage Pro" height="86" src="https://jaywcjlove.github.io/sponsor/screensage.png">
     </a>
-    <a href="https://ip.im/">
+    <a target="_blank" href="https://ip.im/">
       <img alt="IP.IM" height="86" src="https://jaywcjlove.github.io/sponsor/ip.im.png">
     </a>
     <a target="_blank" href="https://warp.dev/awesome-mac">
-      <img alt="warp" height="86" src="https://wangchujiang.com/sponsor/warp-banner.png">
+      <img alt="warp" height="86" src="https://jaywcjlove.github.io/sponsor/warp-banner.png">
     </a>
     <a target="_blank" href="https://zenquery.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome-mac">
-      <img alt="zenquery" height="86" src="https://wangchujiang.com/sponsor/zenquery.png">
+      <img alt="zenquery" height="86" src="https://jaywcjlove.github.io/sponsor/zenquery.png">
     </a>
     <a target="_blank" href="https://pawakalabs.com/products/fakey/">
-      <img alt="fakey" height="86" src="https://wangchujiang.com/sponsor/fakey.png">
+      <img alt="fakey" height="86" src="https://jaywcjlove.github.io/sponsor/fakey.png">
+    </a>
+    <a target="_blank" href="https://tuple.app/awesome-mac">
+      <img alt="Tuple" height="86" src="https://jaywcjlove.github.io/sponsor/tuple.app.png">
     </a>
   </p>
   <br>
